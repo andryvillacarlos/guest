@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.main-container{
+    padding: 30px;
+    border: 1px solid rgb(227, 202, 39);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #edea35, inset 0px 0px 5px #88eb5e;
+
+}
+
+.container{
+    width: 400px;
+    border: 1px solid rgb(165, 168, 22);
+    height: 200px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px #edea35;
+    box-shadow: 0px 3px 5px #9f9f9f;
+    position: relative;
+}
+
+.button-js{
+    width: 100%;
+  
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.btn{
+    width: 130px;
+    font-size: 17px;
+    font-weight: 700;
+    border: none;
+    padding: 8px 0px;
+    border-radius: 2px;
+    box-shadow: 0px 3px 5px #9f9f9f;
+    color: #fff;
+    transition: .6s;
+    cursor: pointer;
+    
+}
+
+.btn:hover{
+    opacity: .8;
+}
+
+.btn-next-js{
+    background: #e7df0b;
+}
+
+.btn-prev-js{
+    background: #08f433;
+}
+
+.play{
+    width: 100%;
+    margin-top: 15px;
+    background: #083bf4;
+    padding: 13px 0px;
+    font-size: 18px;
+    border: none;
+    color: #fff;
+    box-shadow: 0px 3px 5px #9f9f9f;
+    transition: .6s;
+    cursor: pointer;
+}
+
+.instruction-js{
+   margin: 10px;
+  
+  
+}
+
+.play:hover{
+    opacity: .8;
+}
+
+.confirm-js{
+    position: absolute;
+    bottom:4px;
+    right: 4px;
+    width: 60px;
+    display: flex;
+    justify-content: space-between;
+    visibility: hidden;
+}
+
+label{
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.heho{
+    margin-top: 5px;
+    color: #dd1717;
+}
+
+
+
+
+
